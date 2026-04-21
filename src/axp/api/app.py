@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
 
+from axp.apl.err.nrm_rsp import nrm_rsp
 from axp.apl.svc.sal_svc import crt_sal
 from axp.apl.svc.inv_svc import crt_inv
 from axp.apl.svc.fis_svc import crt_fis
@@ -35,14 +36,14 @@ def health() -> dict:
 
 @app.post("/sal")
 def sal(req: SalIn) -> dict:
-    return crt_sal(req.doc_id, req.cur, req.amt)
+    return nrm_rsp(crt_sal(req.doc_id, req.cur, req.amt))
 
 
 @app.post("/inv")
 def inv(req: InvIn) -> dict:
-    return crt_inv(req.mv_id, req.sku, req.qty, req.typ)
+    return nrm_rsp(crt_inv(req.mv_id, req.sku, req.qty, req.typ))
 
 
 @app.post("/fis")
 def fis(req: FisIn) -> dict:
-    return crt_fis(req.tax_id, req.base, req.rate)
+    return nrm_rsp(crt_fis(req.tax_id, req.base, req.rate))

@@ -23,6 +23,7 @@ def test_api_sal_ok():
     data = rsp.json()
     assert data["ok"] is True
     assert data["io"]["ec_ok"] is True
+    assert data["err"]["code"] == "ok"
 
 
 def test_api_inv_ok():
@@ -36,6 +37,7 @@ def test_api_inv_ok():
     data = rsp.json()
     assert data["ok"] is True
     assert data["io"]["ec_ok"] is True
+    assert data["err"]["code"] == "ok"
 
 
 def test_api_fis_ok():
@@ -48,6 +50,7 @@ def test_api_fis_ok():
     data = rsp.json()
     assert data["ok"] is True
     assert data["tax_amt"] == 19.0
+    assert data["err"]["code"] == "ok"
 
 
 def test_api_sal_fail():
@@ -60,3 +63,4 @@ def test_api_sal_fail():
     data = rsp.json()
     assert data["ok"] is False
     assert data["code"] == "amt_gt_0"
+    assert data["err"]["typ"] == "val"

@@ -203,3 +203,12 @@
 - api  = api
 - e2e  = end to end
 - hlth = health
+
+## err v1
+
+- err  = error
+- nrm  = normalize
+- rsp  = response
+- typ  = type
+- msg  = message
+- unk  = unknown
