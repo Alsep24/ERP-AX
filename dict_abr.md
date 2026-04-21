@@ -89,3 +89,18 @@
 - boot = bootstrap
 
 - axp  = axioma package
+
+## agcp v1
+
+- agcp = agent gov ctrl plane
+- cls  = classify
+- gen  = generate
+- cmp  = compile
+- val  = validate
+- evt  = event
+- pol  = policy
+- ec   = evidence card
+- cb   = context bundle
+- grn  = green
+- ylw  = yellow
+- red  = red
