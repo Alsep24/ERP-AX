@@ -153,3 +153,19 @@
 - arg  = argument
 - out  = output
 - jsn  = json
+
+## dom v1
+
+- dom  = domain
+- sal  = sales
+- inv  = inventory
+- fis  = fiscal
+- doc  = document
+- mv   = movement
+- tax  = tax
+- amt  = amount
+- qty  = quantity
+- cur  = currency
+- typ  = type
+- chk  = check
+- calc = calculate
