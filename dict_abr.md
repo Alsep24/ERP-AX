@@ -68,3 +68,24 @@
 - `agt_mvp`: equipo mínimo de agentes
 - `skl_core`: skills núcleo
 - `ev_card`: guía de Evidence Card
+
+## add v1
+
+- app  = app
+- cfg  = config
+- src  = source
+- dom  = domain
+- apl  = application
+- inf  = infra
+- api  = api
+- db   = database
+- unt  = unit test
+- itg  = integration test
+- ld   = loader
+- pot  = policy of truth
+- dmap = domain map
+- rsk  = risk
+- skel = skeleton
+- boot = bootstrap
+
+- axp  = axioma package
