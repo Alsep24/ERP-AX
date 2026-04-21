@@ -120,3 +120,12 @@
 - idp  = idempotency
 - agg  = aggregate
 - ver  = version
+
+## cb v1
+
+- cb    = context bundle
+- fp    = file path
+- hash  = hash
+- ld    = loader
+- ver   = version
+- sync  = sync
