@@ -260,3 +260,13 @@
 ## cfg pkg v1
 
 - cfg  = config pkg
+
+## prs repo v1
+
+- repo = repository
+- prs  = persistence
+- mem  = memory
+- prt  = protocol
+- add  = add
+- lst  = list
+- clr  = clear

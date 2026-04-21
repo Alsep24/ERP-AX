@@ -2,10 +2,12 @@ from dataclasses import asdict
 
 from axp.dom.inv import InvMv, chk_inv
 from axp.apl.pol.run_io import run_io
-from axp.inf.mem.inv_mem import add_inv
+from axp.apl.prs.inv_repo import InvRepo
+from axp.inf.mem.inv_repo_mem import InvRepoMem
 
 
-def crt_inv(mv_id: str, sku: str, qty: int, typ: str) -> dict:
+def crt_inv(mv_id: str, sku: str, qty: int, typ: str, repo: InvRepo | None = None) -> dict:
+    repo = repo or InvRepoMem()
     mv = InvMv(mv_id=mv_id, sku=sku, qty=qty, typ=typ)
 
     ok, code = chk_inv(mv)
@@ -16,7 +18,7 @@ def crt_inv(mv_id: str, sku: str, qty: int, typ: str) -> dict:
             "mv": asdict(mv),
         }
 
-    add_inv(asdict(mv))
+    repo.add(asdict(mv))
 
     io = run_io({
         "task_id": f"inv-{mv_id}",
