@@ -1,0 +1,18 @@
+ver: 1.0.0
+ord:
+  - repo_contracts
+  - adr
+  - schemas_catalogs
+  - docs_struct
+  - rag_support
+rules:
+  - id: pot-001
+    txt: no ejecutar tareas sin cb válido
+  - id: pot-002
+    txt: no escribir cross-mod sin contrato explícito
+  - id: pot-003
+    txt: no usar RAG como fuente final de lógica
+  - id: pot-004
+    txt: todo cambio rojo requiere humano
+  - id: pot-005
+    txt: todo consumidor de eventos debe ser idem

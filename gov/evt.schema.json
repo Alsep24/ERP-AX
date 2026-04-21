@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "evt",
+  "type": "object",
+  "required": [
+    "event_id",
+    "idem_key",
+    "agg_id",
+    "agg_ver",
+    "at",
+    "prod_mod",
+    "schema_ver",
+    "payload"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "idem_key": {
+      "type": "string"
+    },
+    "agg_id": {
+      "type": "string"
+    },
+    "agg_ver": {
+      "type": "integer"
+    },
+    "at": {
+      "type": "string"
+    },
+    "prod_mod": {
+      "type": "string"
+    },
+    "schema_ver": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "cb",
+  "type": "object",
+  "required": [
+    "hdr",
+    "git",
+    "ver_lock",
+    "ai",
+    "ev",
+    "cons"
+  ],
+  "properties": {
+    "hdr": {
+      "type": "object",
+      "required": [
+        "task_id",
+        "gen_at",
+        "ttl",
+        "fresh"
+      ],
+      "properties": {
+        "task_id": {
+          "type": "string"
+        },
+        "gen_at": {
+          "type": "string"
+        },
+        "ttl": {
+          "type": "string"
+        },
+        "fresh": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "git": {
+      "type": "object",
+      "required": [
+        "repo_sha",
+        "base_sha"
+      ],
+      "properties": {
+        "repo_sha": {
+          "type": "string"
+        },
+        "base_sha": {
+          "type": "string"
+        }
+      }
+    },
+    "ver_lock": {
+      "type": "object",
+      "required": [
+        "mm_ver",
+        "adr_ver",
+        "evt_ver",
+        "api_ver",
+        "db_ver",
+        "dep_hash"
+      ],
+      "properties": {
+        "mm_ver": {
+          "type": "string"
+        },
+        "adr_ver": {
+          "type": "string"
+        },
+        "evt_ver": {
+          "type": "string"
+        },
+        "api_ver": {
+          "type": "string"
+        },
+        "db_ver": {
+          "type": "string"
+        },
+        "dep_hash": {
+          "type": "string"
+        }
+      }
+    },
+    "ai": {
+      "type": "object",
+      "required": [
+        "pp_ver",
+        "tb_id"
+      ],
+      "properties": {
+        "pp_ver": {
+          "type": "string"
+        },
+        "tb_id": {
+          "type": "string"
+        }
+      }
+    },
+    "ev": {
+      "type": "object",
+      "required": [
+        "doc_dig",
+        "ret_ids"
+      ],
+      "properties": {
+        "doc_dig": {
+          "type": "string"
+        },
+        "ret_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "cons": {
+      "type": "object",
+      "required": [
+        "inv_on"
+      ],
+      "properties": {
+        "inv_on": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

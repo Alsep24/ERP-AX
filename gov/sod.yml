@@ -1,0 +1,11 @@
+ver: 1.0.0
+roles:
+  - req_appr
+  - pay_appr
+  - pay_exec
+  - acc_post
+  - fis_sign
+rules:
+  - no_same_user: [req_appr, pay_exec]
+  - no_same_user: [pay_appr, pay_exec]
+  - no_same_user: [acc_post, fis_sign]

@@ -1,0 +1,7 @@
+mod: doc
+ctx: doc
+owns: ['file', 'sig', 'ec']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []

@@ -1,0 +1,7 @@
+mod: aud
+ctx: aud
+owns: ['audit_log', 'metric', 'trace']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []

@@ -1,0 +1,35 @@
+ver: 1.0.0
+cls:
+  g:
+    name: green
+    auto: true
+    ex:
+      - docs
+      - tests_only
+      - ref_small
+  y:
+    name: yellow
+    auto: false
+    rev: delegated
+    sample: "10%"
+    ex:
+      - new_feature_non_core
+      - rpt_logic
+      - ui_change
+  r:
+    name: red
+    auto: false
+    rev: human
+    ex:
+      - fiscal_change
+      - sec_change
+      - db_schema
+      - public_contract
+      - money_move
+rules:
+  - if: touches in [fis, sec, acc, tre]
+    cls: r
+  - if: adds_event_consumer == true
+    cls: r
+  - if: docs_only == true
+    cls: g

@@ -1,0 +1,7 @@
+mod: acc
+ctx: acc
+owns: ['je', 'coa', 'period']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []

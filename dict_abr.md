@@ -1,0 +1,70 @@
+# dict_abr
+
+## reglas
+- usar siglas cortas y estables.
+- no crear abreviaturas nuevas sin actualizar este archivo.
+- usar minúsculas en rutas.
+- usar kebab-case solo cuando la sigla sola no baste.
+
+## raíz
+- `axp`: AxiomaERP
+- `op`: operativo
+- `idx`: índice
+- `dict_abr`: diccionario de abreviaturas
+- `road_90d`: roadmap de 90 días
+
+## carpetas
+- `adr`: architecture decision record
+- `gov`: governance
+- `sal`: sales
+- `imp`: implementation
+- `ops`: operations
+- `sec`: security
+- `prd`: product
+- `pil`: pilot
+- `agt`: agents
+- `tst`: tests
+
+## gov
+- `pot`: policy of truth
+- `dmap`: domain map
+- `rsk`: risk
+- `sod`: segregation of duties
+- `dcls`: data classification
+- `mti`: multi-tenant isolation
+- `cb`: context bundle
+- `ec`: evidence card
+- `mm`: module manifest
+- `evt`: event
+- `idem`: idempotency
+
+## sal
+- `icp`: ideal customer profile
+- `pval`: proposal value
+- `pri`: pricing
+- `gtm`: go-to-market
+- `loi_tpl`: letter of intent template
+
+## imp
+- `uat`: user acceptance test
+- `dm`: data migration
+- `chk_go_live`: checklist de salida a producción
+
+## ops
+- `inc`: incident
+- `sla`: service level agreement
+
+## prd
+- `mvp_otc`: MVP order-to-cash
+- `agt_int_vs_prd`: agentes internos vs agentes de producto
+- `chg_ctl`: change control
+
+## pil
+- `rdy_chk`: readiness checklist
+- `sow_tpl`: statement of work template
+- `kpi`: indicadores del piloto
+
+## agt
+- `agt_mvp`: equipo mínimo de agentes
+- `skl_core`: skills núcleo
+- `ev_card`: guía de Evidence Card

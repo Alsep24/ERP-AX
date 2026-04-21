@@ -1,0 +1,7 @@
+mod: int
+ctx: int
+owns: ['adapter', 'webhook', 'edi']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []

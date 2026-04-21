@@ -1,0 +1,7 @@
+mod: tre
+ctx: tre
+owns: ['cash', 'bank_txn', 'rec']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []

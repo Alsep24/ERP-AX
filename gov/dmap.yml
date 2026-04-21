@@ -1,0 +1,48 @@
+ver: 1.0.0
+ctx:
+  - code: iam
+    name: identity_access
+    deps_out: [aud]
+  - code: mdt
+    name: master_data
+    deps_out: [aud]
+  - code: sal
+    name: sales_ar
+    deps_out: [inv, fis, tre, aud]
+  - code: pur
+    name: procurement_ap
+    deps_out: [inv, fis, tre, aud]
+  - code: inv
+    name: inventory_log
+    deps_out: [aud]
+  - code: tre
+    name: treasury_cash_bank
+    deps_out: [acc, aud]
+  - code: acc
+    name: accounting
+    deps_out: [fis, aud]
+  - code: fis
+    name: fiscal
+    deps_out: [aud]
+  - code: wfl
+    name: workflow_appr
+    deps_out: [aud]
+  - code: doc
+    name: documents_evidence
+    deps_out: [aud]
+  - code: int
+    name: integrations
+    deps_out: [aud]
+  - code: aud
+    name: audit_obs
+    deps_out: []
+  - code: agcp
+    name: agent_gov_ctl_plane
+    deps_out: [aud]
+flows:
+  - code: otc
+    name: order_to_cash
+    seq: [mdt, sal, inv, fis, acc, tre, doc, aud]
+  - code: ptp
+    name: procure_to_pay
+    seq: [mdt, pur, inv, fis, acc, tre, doc, aud]

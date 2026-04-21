@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "mm",
+  "type": "object",
+  "required": [
+    "mod",
+    "ctx",
+    "owns",
+    "exp",
+    "pub_evt",
+    "sub_evt",
+    "deps_ok"
+  ],
+  "properties": {
+    "mod": {
+      "type": "string"
+    },
+    "ctx": {
+      "type": "string"
+    },
+    "owns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exp": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pub_evt": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sub_evt": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "deps_ok": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

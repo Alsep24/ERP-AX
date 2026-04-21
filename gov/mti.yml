@@ -1,0 +1,11 @@
+ver: 1.0.0
+std:
+  mode: configurable
+  tiers:
+    - shared_db_rls
+    - shared_db_schema_sep
+    - db_per_tenant
+rules:
+  - tenant_ctx_required: true
+  - no_cross_tenant_query: true
+  - audit_tenant_id: mandatory

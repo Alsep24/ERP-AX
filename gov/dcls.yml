@@ -1,0 +1,12 @@
+ver: 1.0.0
+cls:
+  pub: public
+  int: internal
+  cfd: confidential
+  rst: restricted
+map:
+  customer_name: int
+  customer_tax_id: cfd
+  bank_account: rst
+  invoice_total: cfd
+  auth_secret: rst

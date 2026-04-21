@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ec",
+  "type": "object",
+  "required": [
+    "ec_id",
+    "task_id",
+    "risk",
+    "sum",
+    "ev",
+    "res"
+  ],
+  "properties": {
+    "ec_id": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "risk": {
+      "type": "string",
+      "enum": [
+        "g",
+        "y",
+        "r"
+      ]
+    },
+    "sum": {
+      "type": "string"
+    },
+    "ev": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "res": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "fail",
+        "hold"
+      ]
+    },
+    "rev_need": {
+      "type": "boolean"
+    }
+  }
+}

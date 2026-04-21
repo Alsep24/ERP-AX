@@ -1,0 +1,7 @@
+mod: inv
+ctx: inv
+owns: ['stock', 'move', 'loc']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []

@@ -1,0 +1,7 @@
+mod: pur
+ctx: pur
+owns: ['po', 'grn', 'ap_inv']
+exp: []
+pub_evt: []
+sub_evt: []
+deps_ok: []
