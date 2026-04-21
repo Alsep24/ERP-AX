@@ -146,3 +146,10 @@
 - io   = input output
 - chg  = change
 - run  = run
+
+## cli v1
+
+- cli  = command line interface
+- arg  = argument
+- out  = output
+- jsn  = json
