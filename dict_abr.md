@@ -178,3 +178,12 @@
 - mv   = movement
 - tax  = tax
 - io   = input output
+
+## api v1
+
+- api  = application programming interface
+- in   = input
+- out  = output
+- hlth = health
+- req  = request
+- rsp  = response
