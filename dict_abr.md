@@ -169,3 +169,12 @@
 - typ  = type
 - chk  = check
 - calc = calculate
+
+## svc v1
+
+- svc  = service
+- crt  = create
+- doc  = document
+- mv   = movement
+- tax  = tax
+- io   = input output
