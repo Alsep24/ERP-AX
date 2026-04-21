@@ -104,3 +104,10 @@
 - grn  = green
 - ylw  = yellow
 - red  = red
+
+## mm v1
+
+- mm   = module manifest
+- sch  = schema
+- ld   = loader
+- val  = validate
