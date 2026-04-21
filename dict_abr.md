@@ -270,3 +270,13 @@
 - add  = add
 - lst  = list
 - clr  = clear
+
+## prs repo v1
+
+- repo = repository
+- prs  = persistence
+- mem  = memory
+- prt  = protocol
+- add  = add
+- lst  = list
+- clr  = clear
