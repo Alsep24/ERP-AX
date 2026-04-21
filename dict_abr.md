@@ -129,3 +129,13 @@
 - ld    = loader
 - ver   = version
 - sync  = sync
+
+## ec v1
+
+- ec    = evidence card
+- chk   = check
+- gen   = generate
+- val   = validate
+- sch   = schema
+- st    = status
+- ts    = timestamp
