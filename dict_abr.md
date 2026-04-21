@@ -222,3 +222,10 @@
 - doc  = document
 - mv   = movement
 - tax  = tax
+
+## api deps v1
+
+- dep  = dependency
+- rt   = router
+- ver  = version
+- depc = dependency context
