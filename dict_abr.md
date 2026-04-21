@@ -196,3 +196,10 @@
 - api  = api
 - pth  = path
 - val  = validate
+
+## itg api v1
+
+- itg  = integration test
+- api  = api
+- e2e  = end to end
+- hlth = health
