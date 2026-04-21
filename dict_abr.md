@@ -139,3 +139,10 @@
 - sch   = schema
 - st    = status
 - ts    = timestamp
+
+## pol v1
+
+- pol  = policy
+- io   = input output
+- chg  = change
+- run  = run
