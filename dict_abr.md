@@ -111,3 +111,12 @@
 - sch  = schema
 - ld   = loader
 - val  = validate
+
+## evt v1
+
+- evt  = event
+- sch  = schema
+- chk  = check
+- idp  = idempotency
+- agg  = aggregate
+- ver  = version
