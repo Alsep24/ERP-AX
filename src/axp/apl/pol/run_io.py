@@ -3,6 +3,7 @@ from axp.apl.agcp.val_pol import val_pol
 from axp.apl.cb.gen_cb import gen_cb
 from axp.apl.ec.gen_ec import gen_ec
 from axp.apl.ec.val_ec import val_ec
+from axp.apl.obs.tap_obs import tap_obs
 
 
 def run_io(chg: dict) -> dict:
@@ -29,7 +30,7 @@ def run_io(chg: dict) -> dict:
     ec = gen_ec(task_id, pol_ok, rsk, cb, pol_code)
     ec_ok, ec_code = val_ec(ec)
 
-    return {
+    out = {
         "task_id": task_id,
         "mods": mods,
         "rsk": rsk,
@@ -40,3 +41,5 @@ def run_io(chg: dict) -> dict:
         "ec_ok": ec_ok,
         "ec_code": ec_code,
     }
+
+    return tap_obs(out)

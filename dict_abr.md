@@ -238,3 +238,12 @@
 - add  = add
 - lst  = list
 - clr  = clear
+
+## obs v1
+
+- obs  = observability
+- mk   = make
+- tap  = attach
+- ts   = timestamp
+- st   = status
+- log  = log
