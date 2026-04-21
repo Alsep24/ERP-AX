@@ -247,3 +247,16 @@
 - ts   = timestamp
 - st   = status
 - log  = log
+
+## cfg env v1
+
+- env  = environment
+- cfg  = config
+- appn = app name
+- appv = app version
+- mode = mode
+- dbg  = debug
+
+## cfg pkg v1
+
+- cfg  = config pkg

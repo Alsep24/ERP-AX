@@ -12,4 +12,6 @@ def health(dep: DepC = Depends(get_dep)) -> dict:
         "ok": True,
         "svc": dep.svc,
         "ver": dep.ver,
+        "mode": dep.mode,
+        "dbg": dep.dbg,
     }
