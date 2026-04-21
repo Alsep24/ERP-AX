@@ -212,3 +212,13 @@
 - typ  = type
 - msg  = message
 - unk  = unknown
+
+## dto v1
+
+- dto  = data transfer object
+- in   = input
+- out  = output
+- mk   = make
+- doc  = document
+- mv   = movement
+- tax  = tax
