@@ -229,3 +229,12 @@
 - rt   = router
 - ver  = version
 - depc = dependency context
+
+## prs v1
+
+- prs  = persistence
+- mem  = memory
+- inf  = infra
+- add  = add
+- lst  = list
+- clr  = clear

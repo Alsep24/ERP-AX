@@ -2,6 +2,7 @@ from dataclasses import asdict
 
 from axp.dom.inv import InvMv, chk_inv
 from axp.apl.pol.run_io import run_io
+from axp.inf.mem.inv_mem import add_inv
 
 
 def crt_inv(mv_id: str, sku: str, qty: int, typ: str) -> dict:
@@ -14,6 +15,8 @@ def crt_inv(mv_id: str, sku: str, qty: int, typ: str) -> dict:
             "code": code,
             "mv": asdict(mv),
         }
+
+    add_inv(asdict(mv))
 
     io = run_io({
         "task_id": f"inv-{mv_id}",

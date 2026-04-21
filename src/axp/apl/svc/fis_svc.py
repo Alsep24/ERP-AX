@@ -2,6 +2,7 @@ from dataclasses import asdict
 
 from axp.dom.fis import FisTax, chk_fis, calc_tax
 from axp.apl.pol.run_io import run_io
+from axp.inf.mem.fis_mem import add_fis
 
 
 def crt_fis(tax_id: str, base: float, rate: float) -> dict:
@@ -14,6 +15,8 @@ def crt_fis(tax_id: str, base: float, rate: float) -> dict:
             "code": code,
             "tax": asdict(tax),
         }
+
+    add_fis(asdict(tax))
 
     io = run_io({
         "task_id": f"fis-{tax_id}",
