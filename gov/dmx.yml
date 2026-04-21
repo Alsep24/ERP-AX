@@ -1,0 +1,17 @@
+ver: v1
+
+mods:
+  sal:
+    dom: src/axp/dom/sal.py
+    svc: src/axp/apl/svc/sal_svc.py
+    api: /sal
+
+  inv:
+    dom: src/axp/dom/inv.py
+    svc: src/axp/apl/svc/inv_svc.py
+    api: /inv
+
+  fis:
+    dom: src/axp/dom/fis.py
+    svc: src/axp/apl/svc/fis_svc.py
+    api: /fis

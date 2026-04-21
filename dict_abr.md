@@ -187,3 +187,12 @@
 - hlth = health
 - req  = request
 - rsp  = response
+
+## dmx v1
+
+- dmx  = domain map ext
+- dom  = domain
+- svc  = service
+- api  = api
+- pth  = path
+- val  = validate
